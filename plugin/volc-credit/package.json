@@ -1,0 +1,23 @@
+{
+  "name": "volc-credit",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "exports": {
+    ".": "./server.ts",
+    "./tui": "./dist/tui.js"
+  },
+  "scripts": {
+    "build": "node build.mjs"
+  },
+  "devDependencies": {
+    "@babel/core": "^7.28.0",
+    "@babel/preset-typescript": "^7.27.1",
+    "babel-preset-solid": "^1.9.12"
+  },
+  "dependencies": {
+    "@opentui/core": "^0.6.8",
+    "@opentui/solid": "^0.6.8",
+    "solid-js": "^1.9.20"
+  }
+}
